@@ -4,7 +4,7 @@
 
 Context-window governor, multi-runtime auto-router & Bot Fleet Studio deciding when to use, evolve, forge, or withhold a project bot across **Antigravity (AGY)**, **multi-profile Hermes Agent**, and **Meta Muse Code**.
 
-[![Zoth AutoBot CI](https://github.com/1nc0gn30/zoth-autobot/actions/workflows/ci.yml/badge.svg)](https://github.com/1nc0gn30/zoth-autobot/actions/workflows/ci.yml)
+[![Zoth AutoBot CI](https://github.com/NullAITech/zoth-autobot/actions/workflows/ci.yml/badge.svg)](https://github.com/NullAITech/zoth-autobot/actions/workflows/ci.yml)
 ![Version](https://img.shields.io/badge/version-v4.3.0-D4AF37?style=flat-square)
 ![Python](https://img.shields.io/badge/python-3.10%2B%20stdlib%20only-34D399?style=flat-square)
 ![MCP](https://img.shields.io/badge/MCP-18%20annotated%20tools-60A5FA?style=flat-square)
@@ -19,7 +19,7 @@ Context-window governor, multi-runtime auto-router & Bot Fleet Studio deciding w
 
 </div>
 
-> **▶ Full-Resolution 60fps Launch Showreel (`-14.0 LUFS` Audio):** [`docs/media/zoth-autobot-showreel.mp4`](docs/media/zoth-autobot-showreel.mp4) (`1280×720`, `15.0s`, `2.05 MB`) · **Live Showcase:** [`https://zoth.nullai.tech/autobot`](https://zoth.nullai.tech/autobot) · **Local Showcase:** `http://127.0.0.1:8192/showcase`
+> **▶ Full-Resolution 60fps Launch Showreel (`-14.0 LUFS` Audio):** [`docs/media/zoth-autobot-showreel.mp4`](docs/media/zoth-autobot-showreel.mp4) (`1280×720`, `15.0s`, `2.05 MB`) · **Live Showcase:** [`https://zoth.tech/autobot`](https://zoth.tech/autobot) · **Local Showcase:** `http://127.0.0.1:8192/showcase`
 > **Live UI & CLI Walkthrough Videos:** [Bot Fleet Studio & Auto-Router (`demo-fleet-studio.mp4`)](docs/media/demo-fleet-studio.mp4) · [Live Agent Radar, Ivory Light & 9/9 Proof Lab (`demo-live-radar-lab.mp4`)](docs/media/demo-live-radar-lab.mp4) · [Handoff Brief, Replay & Bot Builder (`demo-handoff-builder.mp4`)](docs/media/demo-handoff-builder.mp4) · [CLI Terminal Workflow (`demo-cli-terminal.mp4`, `-14.0 LUFS` Audio)](docs/media/demo-cli-terminal.mp4)
 
 **Documentation:** [Architecture Reference (`ARCHITECTURE.md`)](ARCHITECTURE.md) · [Multi-Runtime Integration Guide (`docs/INTEGRATION_GUIDE.md`)](docs/INTEGRATION_GUIDE.md) · [Operator Cookbook & Recipes (`docs/RECIPES.md`)](docs/RECIPES.md) · [Changelog (`CHANGELOG.md`)](CHANGELOG.md) · [Engineering Roadmap (`ROADMAP.md`)](ROADMAP.md) · [Security Policy (`SECURITY.md`)](SECURITY.md)
@@ -27,7 +27,7 @@ Context-window governor, multi-runtime auto-router & Bot Fleet Studio deciding w
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/zoth-autobot.git
+git clone https://github.com/NullAITech/zoth-autobot.git
 cd zoth-autobot
 
 # 1. Start the local Control Surface, /showcase page & SSE daemon on http://127.0.0.1:8192
@@ -149,7 +149,7 @@ Bot     : Zoth AutoBot (zoth-autobot) · /home/zoth/NullAITech/zoth-autobot
 <ZOTH_AUTOBOT_ACTIVE_BOT id="zoth-autobot" name="Zoth AutoBot" archetype="Systems & Daemon Architect">
 Memory tag: bot:zoth-autobot
 Workspace: /home/zoth/NullAITech/zoth-autobot
-Domain: https://zoth.nullai.tech/
+Domain: https://zoth.tech/
 System directives:
 You are the dedicated Systems & Daemon Architect + AI Agent & Memory Orchestrator bot for Zoth AutoBot (memory tag: bot:zoth-autobot).
 Primary workspace: /home/zoth/NullAITech/zoth-autobot (branch: main).
